@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Demo - Modern Business Template</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .card-description { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; line-clamp: 3; overflow: hidden; }
+        .read-more-btn { background: none; border: 1px solid var(--primary-dark); color: var(--primary-dark); padding: 5px 10px; border-radius: 5px; cursor: pointer; margin: 10px 0; transition: all 0.3s ease; }
+        .read-more-btn:hover { background: #c4664e; color: white; transform: translateY(-2px); }
+        .modal { display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); }
+        .modal-content { background: white; margin: 5% auto; padding: 40px; border-radius: 16px; width: 90%; max-width: 700px; box-shadow: 0 20px 60px rgba(0,0,0,0.3); position: relative; }
+        .modal-content h3 { color: var(--secondary-dark); margin-bottom: 20px; font-size: 24px; }
+        .modal-content p { line-height: 1.8; font-size: 16px; color: var(--text); }
+        .close { position: absolute; top: 15px; right: 25px; color: #999; font-size: 32px; font-weight: bold; cursor: pointer; transition: color 0.3s; }
+        .close:hover { color: var(--secondary-dark); }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container header-container">
+        <div class="logo">
+            <h1>Kurima<span>LiveDemos</span></h1>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="template.html">← Back to Templates</a></li>
+            </ul>
+            <button class="mobile-menu-btn">☰</button>
+        </nav>
+    </div>
+</header>
+
+<main class="main-content">
+    <div class="container">
+        <section class="page-section">
+            <h2>Image Grid Demo</h2>
+
+            <div class="services-grid">
+                <!-- Card 1 -->
+                <div class="service-card">
+                    <img src="resource/portfolio.png" alt="Demo 1" style="width:100%; display:block;">
+                    <div class="card-content">
+                        <h3>portfolio Site</h3>
+                        <p class="card-description">This portfolio site features a clean, modern single-column layout designed for easy browsing. Its style leans into "Afro-Minimalism"—a blend of minimalist design with subtle cultural influences—creating a professional, visually focused, and culturally-informed aesthetic that highlights the designer's work and story.</p>
+                        <button class="read-more-btn" onclick="openModal('modal1')">Read More</button>
+                        <a href="https://kunwemdaka-source.github.io/Kurima-portfolio-site-live-demo-/" class="btn" target="_blank">View Live Demo</a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="service-card">
+                    <img src="resource\tech ecommerce.png" alt="Demo 2" style="width:100%; display:block;">
+                    <div class="card-content">
+                        <h3>Tech eCommerce Site</h3>
+                        <p class="card-description">This TechHub eCommerce site uses a clean, structured layout designed for easy browsing and sales conversion. It features a hero banner with a bold call-to-action, followed by grid-based product listings that display items with clear imagery, prices, and reviews. The style is modern, functional, and product-focused, with repetitive CTAs ("Add to Cart," "Start Shopping") and trust indicators like customer counts to drive purchases. The overall design prioritizes clarity, usability, and a straightforward shopping experience.</p>
+                        <button class="read-more-btn" onclick="openModal('modal2')">Read More</button>
+                        <a href="https://kunwemdaka-source.github.io/Kurima-Tech-eCommerce-site-live-demo-/" class="btn" target="_blank">View Live Demo</a>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="service-card">
+                    <img src="resource\business site.png" alt="Demo 3" style="width:100%; display:block;">
+                    <div class="card-content">
+                        <h3>Business Site</h3>
+                        <p class="card-description">This website features a professional and corporate layout built for credibility and lead generation. Its style is clean, direct, and service-oriented, with a strong focus on guiding visitors toward key actions like requesting a quote. The structure is linear and functional, moving from a bold hero statement into a prominent contact form, supported by an informative footer. The overall design prioritizes clarity, trust, and practicality to attract commercial and residential clients.</p>
+                        <button class="read-more-btn" onclick="openModal('modal3')">Read More</button>
+                        <a href="https://kunwemdaka-source.github.io/Kurima-Business-site-live-demo-/" class="btn" target="_blank">View Live Demo</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </div>
+</main>
+
+<!-- Modals -->
+<div id="modal1" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('modal1')">&times;</span>
+        <h3>Portfolio Site - Full Description</h3>
+        <p>This portfolio site features a clean, modern single-column layout designed for easy browsing. Its style leans into "Afro-Minimalism"—a blend of minimalist design with subtle cultural influences—creating a professional, visually focused, and culturally-informed aesthetic that highlights the designer's work and story. The site includes interactive elements, smooth scrolling, and responsive design that adapts to all devices. It showcases projects with detailed case studies, client testimonials, and a comprehensive about section that tells the designer's unique story and approach to creative work.</p>
+    </div>
+</div>
+
+<div id="modal2" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('modal2')">&times;</span>
+        <h3>Tech eCommerce Site - Full Description</h3>
+        <p>This TechHub eCommerce site uses a clean, structured layout designed for easy browsing and sales conversion. It features a hero banner with a bold call-to-action, followed by grid-based product listings that display items with clear imagery, prices, and reviews. The style is modern, functional, and product-focused, with repetitive CTAs ("Add to Cart," "Start Shopping") and trust indicators like customer counts to drive purchases. The overall design prioritizes clarity, usability, and a straightforward shopping experience. Additional features include advanced filtering, wishlist functionality, secure checkout process, customer reviews system, and comprehensive product search capabilities.</p>
+    </div>
+</div>
+
+<div id="modal3" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal('modal3')">&times;</span>
+        <h3>Business Site - Full Description</h3>
+        <p>This website features a professional and corporate layout built for credibility and lead generation. Its style is clean, direct, and service-oriented, with a strong focus on guiding visitors toward key actions like requesting a quote. The structure is linear and functional, moving from a bold hero statement into a prominent contact form, supported by an informative footer. The overall design prioritizes clarity, trust, and practicality to attract commercial and residential clients. The site includes detailed service pages, client testimonials, case studies, team profiles, and comprehensive contact information with multiple communication channels.</p>
+    </div>
+</div>
+
+<script>
+    // Mobile menu toggle
+    const btn = document.querySelector('.mobile-menu-btn');
+    const nav = document.querySelector('.nav-links');
+    btn.addEventListener('click', () => {
+        nav.classList.toggle('active');
+    });
+    
+    // Modal functions
+    function openModal(modalId) {
+        document.getElementById(modalId).style.display = 'block';
+    }
+    
+    function closeModal(modalId) {
+        document.getElementById(modalId).style.display = 'none';
+    }
+    
+    // Close modal when clicking outside
+    window.onclick = function(event) {
+        if (event.target.classList.contains('modal')) {
+            event.target.style.display = 'none';
+        }
+    }
+</script>
+
+</body>
+</html>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>KURIMA<span> Consulting</span></h3>
+                    <p>Professional website templates and development services for modern businesses.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Template Demo</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Main Site</h4>
+                    <ul>
+                        <li><a href="index.html">KURIMA Home</a></li>
+                        <li><a href="template.html">All Templates</a></li>
+                        <li><a href="solutions.html">Our Solutions</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt" style="margin-right: 10px;"></i> 2167 Edgar Ave, Midrand</li>
+                        <li><i class="fas fa-phone" style="margin-right: 10px;"></i> +27 11 318 4758</li>
+                        <li><i class="fas fa-envelope" style="margin-right: 10px;"></i> info@kurimconsulting.co.za</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2026 KURIMA Consulting. All rights reserved. | Template Demo</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

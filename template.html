@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Templates - Kurima Consulting</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html"><h1>KURIMA<span> Consulting</span></h1></a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="solutions.html">Solutions</a></li>
+                <li><a href="template.html" class="active">Template</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <div class="main-content">
+        <div class="container">
+            <div class="page-section">
+                <h2>Website Templates</h2>
+                <p>We offer professional, responsive website templates designed specifically for small and medium businesses. Our templates are built with modern design principles and optimized for performance.</p>
+            </div>
+            
+            <div class="template-demo" style="margin-bottom: 60px;">
+                <h3>Modern Business Template</h3>
+                <p>A responsive, multi-page template perfect for consulting businesses. Features include service sections, team profiles, contact forms, and client testimonials.</p>
+                <a href="demo.html" class="btn" style="margin-right: 15px;">View Live Demo</a>
+                <a href="contact.html" class="btn btn-primary">Get Quote</a>
+            </div>
+            
+            <div class="page-section">
+                <h3>Template Features</h3>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="card-content">
+                            <div class="icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <h4>Fully Responsive</h4>
+                            <p>Looks great on all devices - from mobile phones to desktop computers.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="card-content">
+                            <div class="icon">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <h4>Fast Loading</h4>
+                            <p>Optimized for speed and performance to improve user experience and SEO.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="card-content">
+                            <div class="icon">
+                                <i class="fas fa-edit"></i>
+                            </div>
+                            <h4>Easy to Customize</h4>
+                            <p>Clean code structure with clear documentation for easy customization.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>KURIMA<span> Consulting</span></h3>
+                    <p>Specialized management and technology consulting for small and medium enterprises in South Africa.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="solutions.html">Solutions</a></li>
+                        <li><a href="template.html">Template</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><a href="solutions.html">Technology Solutions</a></li>
+                        <li><a href="solutions.html">Consulting Solutions</a></li>
+                        <li><a href="solutions.html">Web Solutions</a></li>
+                        <li><a href="template.html">Website Templates</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt" style="margin-right: 10px;"></i> 2167 Edgar Ave, Midrand</li>
+                        <li><i class="fas fa-phone" style="margin-right: 10px;"></i> +27 72 293 2290</li>
+                        <li><i class="fas fa-envelope" style="margin-right: 10px;"></i> info@kurimconsulting.co.za</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2026 KURIMA Consulting. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/27722932290" target="_blank" class="whatsapp-btn">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+    <script>
+        // Scroll to top functionality
+        const scrollToTopBtn = document.getElementById('scrollToTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                scrollToTopBtn.classList.add('show');
+            } else {
+                scrollToTopBtn.classList.remove('show');
+            }
+        });
+        
+        scrollToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>

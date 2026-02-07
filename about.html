@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Kurima Consulting</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .team-description { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; line-clamp: 3; overflow: hidden; margin-bottom: var(--space-sm); }
+        .read-more-btn { background: none; border: 1px solid var(--neon-primary); color: var(--neon-primary); padding: 8px 16px; border-radius: var(--radius-sm); cursor: pointer; margin-top: auto; transition: all 0.3s ease; font-size: 0.9rem; font-weight: 500; }
+        .read-more-btn:hover { background: var(--neon-primary); color: white; transform: translateY(-2px); }
+        .modal { display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); }
+        .modal-content { background: white; margin: 5% auto; padding: 40px; border-radius: var(--radius); width: 90%; max-width: 700px; box-shadow: 0 20px 60px rgba(0,0,0,0.3); position: relative; }
+        .modal-content h3 { color: var(--neon-accent); margin-bottom: 20px; font-size: 24px; }
+        .modal-content p { line-height: 1.8; font-size: 16px; color: var(--text-secondary); }
+        .close { position: absolute; top: 15px; right: 25px; color: #999; font-size: 32px; font-weight: bold; cursor: pointer; transition: color 0.3s; }
+        .close:hover { color: var(--neon-accent); }
+        .vision-mission-section { background-color: var(--bg-tertiary); padding: var(--space-md); border-radius: var(--radius); margin-bottom: var(--space-md); border: 1px solid rgba(0, 0, 0, 0.05); }
+        .vision-mission-section h3 { color: var(--neon-primary); margin-bottom: var(--space-sm); }
+        .vision-mission-section p { font-style: italic; font-size: 1.1rem; margin-bottom: 0; }
+        .about-list { margin: var(--space-sm) 0 var(--space-md) var(--space-md); }
+        .about-list li { margin-bottom: var(--space-xs); color: var(--text-secondary); line-height: 1.6; }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html"><h1>KURIMA<span> Consulting</span></h1></a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="solutions.html">Solutions</a></li>
+                <li><a href="template.html">Template</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <div class="main-content">
+        <div class="container">
+            <div class="page-section">
+                <h2>About Us</h2>
+                <p><strong>KURIMA Consulting</strong> is a specialised management and technology consulting company offering a portfolio of services to small and medium enterprises, cutting across industries and sectors in South Africa. The division provides services aimed at reducing technology costs, mitigating business risk and ultimately improving business performance.</p>
+                <p>New enterprises are assisted to gain access to technologies and technology solutions. In summary, KURIMA Consulting assists businesses:</p>
+                
+                <ul class="about-list">
+                    <li>Achieve more efficient operations through applications of appropriate management and technology solutions</li>
+                    <li>Establish web presence through website hosting, design and content development</li>
+                    <li>Acquire appropriate technology hardware and software</li>
+                    <li>Create computer networks and connections</li>
+                </ul>
+            </div>
+            
+            <div class="page-section">
+                <h2>Vision & Mission</h2>
+                <div class="vision-mission-section">
+                    <h3>Vision</h3>
+                    <p>A dominant provider of management and technology consulting services within the small and medium enterprises sector in South Africa.</p>
+                </div>
+                
+                <div class="vision-mission-section">
+                    <h3>Mission</h3>
+                    <p>We provide quality, innovative, unique, reliable and relevant management and technology solutions.</p>
+                </div>
+                
+                <div class="vision-mission-section">
+                    <h3>Our Philosophy</h3>
+                    <p>"…simplified service, for innovative solutions…"</p>
+                    <p style="font-style: normal; margin-top: var(--space-sm);">Our operating philosophy is to provide simplified management and technology services to our customers resulting in future oriented innovative solutions. We always partner with our customers in developing customised management and technology solutions to produce suitable innovative results that are beneficial to the business.</p>
+                </div>
+            </div>
+            
+            <div class="page-section">
+                <h2>Our Team</h2>
+                <p>KURIMA Consulting is fully registered with CIPC as a close corporation and comply with the legislative and taxation requirements. The company is 100% black owned.</p>
+                
+                <div class="team-grid">
+                    <div class="team-card">
+                        <div class="card-content">
+                            <h3>Mdaka Ntombi</h3>
+                            <p><strong>Role:</strong> General Management & Finances</p>
+                            <p class="team-description">Ntombi is responsible for the general management of KURIMA Consulting's business operations and finances. She has been the key driver to the establishment of KURIMA Technologies. Ntombi, a qualified bookkeeper has been with the company since its inception.</p>
+                            <button class="read-more-btn" onclick="openModal('ntombiModal')">Read More</button>
+                        </div>
+                    </div>
+                    
+                    <div class="team-card">
+                        <div class="card-content">
+                            <h3>Mdaka Rivalani</h3>
+                            <p><strong>Role:</strong> Daily Operations & Technology Solutions</p>
+                            <p class="team-description">Rivalani is responsible for the daily operations of KURIMA Consulting and the delivery of the technology solutions to our customers. Rivalani, an information technology specialist has been with the company for the past five years.</p>
+                            <button class="read-more-btn" onclick="openModal('rivalaniModal')">Read More</button>
+                        </div>
+                    </div>
+                    
+                    <div class="team-card">
+                        <div class="card-content">
+                            <h3>Kun'we Mdaka</h3>
+                            <p><strong>Role:</strong> Graphic & Web Designer</p>
+                            <p class="team-description">Kun'we Mdaka serves as the in-house Graphic & Web Designer for KURIMA Consulting, a 100% black-owned and CIPC-registered close corporation. Since joining the company in 2021, he has supported its visual identity, marketing materials, and digital presence through creative design and front-end web development. Working alongside the operations and technology teams, Kun'we contributes to the company's visual strategy by delivering cohesive, professional design solutions that align with KURIMA's consulting and technology services.</p>
+                            <button class="read-more-btn" onclick="openModal('kunweModal')">Read More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modals -->
+    <div id="ntombiModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('ntombiModal')">&times;</span>
+            <h3>Mdaka Ntombi - Full Profile</h3>
+            <p><strong>Role:</strong> General Management & Finances</p>
+            <p>Ntombi is responsible for the general management of KURIMA Consulting's business operations and finances. She has been the key driver to the establishment of KURIMA Technologies. Ntombi, a qualified bookkeeper has been with the company since its inception.</p>
+        </div>
+    </div>
+
+    <div id="rivalaniModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('rivalaniModal')">&times;</span>
+            <h3>Mdaka Rivalani - Full Profile</h3>
+            <p><strong>Role:</strong> Daily Operations & Technology Solutions</p>
+            <p>Rivalani is responsible for the daily operations of KURIMA Consulting and the delivery of the technology solutions to our customers. Rivalani, an information technology specialist has been with the company for the past five years.</p>
+        </div>
+    </div>
+
+    <div id="kunweModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('kunweModal')">&times;</span>
+            <h3>Kun'we Mdaka - Full Profile</h3>
+            <p><strong>Role:</strong> Graphic & Web Designer</p>
+            <p>Kun'we Mdaka serves as the in-house Graphic & Web Designer for KURIMA Consulting, a 100% black-owned and CIPC-registered close corporation. Since joining the company in 2021, he has supported its visual identity, marketing materials, and digital presence through creative design and front-end web development. Working alongside the operations and technology teams, Kun'we contributes to the company's visual strategy by delivering cohesive, professional design solutions that align with KURIMA's consulting and technology services.</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>KURIMA<span> Consulting</span></h3>
+                    <p>Specialized management and technology consulting for small and medium enterprises in South Africa.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="solutions.html">Solutions</a></li>
+                        <li><a href="template.html">Template</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><a href="solutions.html">Technology Solutions</a></li>
+                        <li><a href="solutions.html">Consulting Solutions</a></li>
+                        <li><a href="solutions.html">Web Solutions</a></li>
+                        <li><a href="template.html">Website Templates</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt" style="margin-right: 10px;"></i> 2167 Edgar Ave, Midrand</li>
+                        <li><i class="fas fa-phone" style="margin-right: 10px;"></i> +27 72 293 2290</li>
+                        <li><i class="fas fa-envelope" style="margin-right: 10px;"></i> info@kurimconsulting.co.za</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2026 KURIMA Consulting. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        function openModal(modalId) {
+            document.getElementById(modalId).style.display = 'block';
+        }
+        
+        function closeModal(modalId) {
+            document.getElementById(modalId).style.display = 'none';
+        }
+        
+        window.onclick = function(event) {
+            if (event.target.classList.contains('modal')) {
+                event.target.style.display = 'none';
+            }
+        }
+    </script>
+</body>
+</html>
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/27722932290" target="_blank" class="whatsapp-btn">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        function openModal(modalId) {
+            document.getElementById(modalId).style.display = 'block';
+        }
+
+        function closeModal(modalId) {
+            document.getElementById(modalId).style.display = 'none';
+        }
+
+        window.onclick = function(event) {
+            const modals = document.querySelectorAll('.modal');
+            modals.forEach(modal => {
+                if (event.target === modal) {
+                    modal.style.display = 'none';
+                }
+            });
+        }
+        
+        // Scroll to top functionality
+        const scrollToTopBtn = document.getElementById('scrollToTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                scrollToTopBtn.classList.add('show');
+            } else {
+                scrollToTopBtn.classList.remove('show');
+            }
+        });
+        
+        scrollToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
